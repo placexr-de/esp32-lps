@@ -50,7 +50,7 @@ This guide describes the setup and usage of:
 | Espressif ESP32 board package | >= 4.0.0 |
 | Makerfabs-modified DW1000 library | [e42bbee](https://github.com/Makerfabs/Makerfabs-ESP32-UWB/blob/e42bbeeae51de5a70574319a95406451c0fe0aa7/mf_DW1000.zip) (source revision) |
 | Python | >= 3.12.3 |
-| Python dependencies | [Installed package versions](./esp32lps-tag/requirements.txt) |
+| Python dependencies | [Installed package versions](./src/requirements.txt) |
 | Linux / Windows | Ubuntu >= 24.04.1 / Windows 11, version 26H2 or later |
 
 
@@ -61,7 +61,7 @@ This guide describes the setup and usage of:
 First, clone this repository on the host PC using Git:
 
 ```bash
-$ git clone ...
+$ git clone https://github.com/placexr-de/esp32-lps
 $ cd esp32-lps/src
 ```
 
@@ -131,7 +131,7 @@ At the top of the `*.ino` sketch, edit these values to match your network.
 ```cpp
 static const char *WIFI_SSID = "YOUR_WIFI_SSID";
 static const char *WIFI_PASSWORD = "YOUR_WIFI_PASSWORD";
-static const char *UDP_HOST = "192.168.8.200";
+static const char *UDP_HOST = "192.168.8.100";
 static constexpr uint16_t UDP_PORT = 5005;
 ```
 
